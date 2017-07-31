@@ -1,0 +1,1 @@
+Small bugs are just like Normal bugs, except smaller. That makes them harder to hit. They are the second type of bug that the player encounters.
