@@ -1,1 +1,1 @@
-Normal Bugs are the easiest to kill. When they are tapped, they will reappear in a different part of the screen.  They are the only bugs up until level five, when [https://github.com/Kevweasley/Blob-Game/wiki/Small-Bugs](Small bugs) appear.``
+Normal Bugs are the easiest to kill. When they are tapped, they will reappear in a different part of the screen.  They are the only bugs up until level five, when [Small Bugs](https://github.com/Kevweasley/Blob-Game/wiki/Small-Bugs) appear.
