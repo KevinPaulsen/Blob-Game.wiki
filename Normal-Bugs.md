@@ -1,0 +1,1 @@
+Normal Bugs are the easiest to kill. When they are tapped, they will reappear in a different part of the screen.  They are the only bugs up until level five, when LINK SMALL BUGS appear.
