@@ -1,0 +1,1 @@
+Crawling Bugs will crawl around the screen. This makes them especially hard to defeat while there's other bugs appearing.  They are the third type of [bug](https://github.com/Kevweasley/Blob-Game/wiki/Bugs) the player encounters.
