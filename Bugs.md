@@ -5,5 +5,5 @@ Bugs are the main enemy in _Bugs!_ There are five main types. These types, order
 4. Teleporting Bug  
 5. Exploding Bug  
 
-        In order to destroy them, they must be tapped in accordance to their health.  
+  In order to destroy them, they must be tapped in accordance to their health.  
 Once a bug's health is equal to 0, that bug is killed. The number of bugs and their health varies from level to level.
