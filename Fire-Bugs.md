@@ -1,0 +1,1 @@
+Fire bugs are the last type of [bug](https://github.com/Kevweasley/Blob-Game/wiki/Bugs) the player encounters. They can appear no earlier than level 13. They appear in two forms: a bright red "live" version, and a gray "dead" version. If
