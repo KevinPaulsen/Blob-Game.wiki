@@ -2,5 +2,5 @@
 
 _Bugs!_ is an application for Android which involves tapping and defeating a multitude of bugs as well as purchasing upgrades to extinguish more of those six-legged terrors. How devious!  
 Begin learning about the game by clicking one of the links below:  
-[Bugs](https://github.com/Kevweasley/Blob-Game/wiki/Bugs)
-[Shop](https://github.com/Kevweasley/Blob-Game/wiki/Shop)
+[Bugs](https://github.com/Kevweasley/Blob-Game/wiki/Bugs)  
+[Shop](https://github.com/Kevweasley/Blob-Game/wiki/Shop)  
