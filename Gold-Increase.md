@@ -1,5 +1,6 @@
 ### _"This upgrade will increase the gold you're rewarded when you defeat a wave of bugs!"_
-Shopkeeper  
+-Shopkeeper  
+
 The aptly named Gold Increase increases the gold earned after each level:  
 Gold Increase 1 = 1.25x  
 Gold Increase 2 = 1.50x  
