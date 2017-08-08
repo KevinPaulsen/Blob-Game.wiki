@@ -1,7 +1,7 @@
 The shop is a key location in _Bugs!_ the shop contains three upgrades and one power up. All four of them have five levels. They are:   
 1. Damage Increase  
 1. Radius Increase  
-1. Gold Increase  
+1. [Gold Increase](https://github.com/Kevweasley/Blob-Game/wiki/Shop/Gold-Increase)
 
 These upgrades increase the damage per tap, the area where the taps hit, and the gold rewarded to the player.
 1. Pesticide  
