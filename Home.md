@@ -4,3 +4,4 @@ _Bugs!_ is an application for Android which involves tapping and defeating a mul
 Begin learning about the game by clicking one of the links below:  
 [Bugs](https://github.com/Kevweasley/Blob-Game/wiki/Bugs)  
 [Shop](https://github.com/Kevweasley/Blob-Game/wiki/Shop)  
+[How to Play](https://github.com/Kevweasley/Blob-Game/wiki/How-to-Play)
