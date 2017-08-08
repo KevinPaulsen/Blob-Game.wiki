@@ -13,5 +13,5 @@ Gold Increase 2 = 1732
 Gold Increase 3 = 7696  
 Gold Increase 4 = 46080  
 Gold Increase 5 = 394652  
-Note that it does not increase the random coin value
+This upgrade does not increase the random coin value.
 
