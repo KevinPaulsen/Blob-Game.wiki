@@ -1,1 +1,2 @@
-Small bugs are just like [Normal Bugs](https://github.com/Kevweasley/Blob-Game/wiki/Normal-Bugs), except smaller and purple. That makes them harder to hit. They are the second type of bug that the player encounters.
+Small bugs are just like [Normal Bugs](https://github.com/Kevweasley/Blob-Game/wiki/Normal-Bugs), except smaller and purple. That makes them harder to hit. They are the second type of bug that the player encounters.  
+![Small Bug](https://raw.githubusercontent.com/Kevweasley/Blob-Game/master/Bugs/S/Sidle.png)
